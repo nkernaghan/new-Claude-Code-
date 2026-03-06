@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 34566c55dc5de416078cb224c1158fc902ef19fe Nicholas Kernaghan <nickkernaghan@mac.local.ftr> 1772644326 -0500	commit (initial): Initialize claude-code brain repo
+34566c55dc5de416078cb224c1158fc902ef19fe 758c72c7ad3ffefe6e8a00b89af5b4ac2d65448f Nicholas Kernaghan <nickkernaghan@mac.local.ftr> 1772644466 -0500	commit: feat: explicit RESEARCH→web-fetch+research_verifier and BUILD→builder+filesystem-access routing
